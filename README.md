@@ -2,6 +2,8 @@
 
 ### *Create stunning, high-quality AI art using Stable Diffusion, Gradio & Google Colab*
 
+<img width="1536" height="1024" alt="ChatGPT Image Nov 20, 2025, 03_51_55 PM" src="https://github.com/user-attachments/assets/3b6a82e0-43be-4133-80ec-7b51765ddafa" />
+
 ---
 
 ## 🚀 Overview
