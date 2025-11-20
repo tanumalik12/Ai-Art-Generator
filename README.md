@@ -1,8 +1,3 @@
-Here is your **advanced README** (text-only).
-Your **banner image** will be sent in the *next message*.
-
----
-
 # 🌟 AI Art Generator
 
 ### *Create stunning, high-quality AI art using Stable Diffusion, Gradio & Google Colab*
@@ -104,6 +99,3 @@ MIT License – free to use, modify, and integrate.
 **Tanu Mallick**
 AI & Robotics Enthusiast | Developer | Innovator
 
----
-
-Your **AI-themed banner image** will be generated in the **next message**.
